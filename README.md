@@ -1,1 +1,2 @@
-# project-html-css-flexbox
+In this project i did some great work to write my first web-page. I used all whe info I know at the moment about html, css and flexbox. I like this project, it's great.
+link to web-page - https://paravrp-cmyk.github.io/project-html-css-flexbox/
